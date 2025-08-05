@@ -1,51 +1,51 @@
 const cardArray = [
     {
         name: 'fries',
-        img: 'images/fries.png',
+        img: 'images/67camaro.png',
     },
     {
         name: 'cheeseburger',
-        img: 'images/cheeseburger.png',
+        img: 'images/dolorean.png',
     },
     {
         name: 'hotdot',
-        img: 'images/hotdog.png',
+        img: 'images/elanor.png',
     },
     {
         name: 'ice cream',
-        img: 'images/ice-cream.png',
+        img: 'images/evo.png',
     },
     {
         name: 'milkshake',
-        img: 'images/milkshake.png',
+        img: 'images/ff-brian.png',
     },
     {
         name: 'pizza',
-        img: 'images/pizza.png',
+        img: 'images/ff-charger.png',
     },
     {
         name: 'fries',
-        img: 'images/fries.png',
+        img: 'images/67camaro.png',
     },
     {
         name: 'cheeseburger',
-        img: 'images/cheeseburger.png',
+        img: 'images/dolorean.png',
     },
     {
         name: 'hotdot',
-        img: 'images/hotdog.png',
+        img: 'images/elanor.png',
     },
     {
         name: 'ice cream',
-        img: 'images/ice-cream.png',
+        img: 'images/evo.png',
     },
     {
         name: 'milkshake',
-        img: 'images/milkshake.png',
+        img: 'images/ff-brian.png',
     },
     {
         name: 'pizza',
-        img: 'images/pizza.png',
+        img: 'images/ff-charger.png',
     },
 
 ]
